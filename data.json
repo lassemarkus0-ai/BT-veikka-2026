@@ -481,7 +481,7 @@
       "date": "28.11.2026 17.00",
       "homeTeam": "Ässät",
       "awayTeam": "Kärpät",
-      "result": "",
+      "result": "2",
       "predictions": {
         "Asko": "2",
         "Markus": "1",
@@ -490,7 +490,10 @@
         "Kari": "1",
         "Pasi": "2",
         "Olavi": "1"
-      }
+      },
+      "homeGoals": 3,
+      "awayGoals": 1,
+      "finishedType": "ENDED_DURING_REGULAR_GAME_TIME"
     },
     {
       "date": "02.12.2026 18.30",
