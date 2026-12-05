@@ -517,7 +517,7 @@
       "date": "04.12.2026 19.30",
       "homeTeam": "Lukko",
       "awayTeam": "Kärpät",
-      "result": "",
+      "result": "2",
       "predictions": {
         "Asko": "2",
         "Markus": "1",
@@ -526,7 +526,10 @@
         "Kari": "2",
         "Pasi": "1",
         "Olavi": "1"
-      }
+      },
+      "homeGoals": 6,
+      "awayGoals": 0,
+      "finishedType": "ENDED_DURING_REGULAR_GAME_TIME"
     },
     {
       "date": "05.12.2026 17.00",
