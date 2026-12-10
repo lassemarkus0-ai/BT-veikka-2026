@@ -553,7 +553,7 @@
       "date": "09.12.2026 18.30",
       "homeTeam": "Jokerit",
       "awayTeam": "Kärpät",
-      "result": "",
+      "result": "2",
       "predictions": {
         "Asko": "2",
         "Markus": "1",
@@ -562,7 +562,10 @@
         "Kari": "2",
         "Pasi": "1",
         "Olavi": "2"
-      }
+      },
+      "homeGoals": 4,
+      "awayGoals": 3,
+      "finishedType": "ENDED_DURING_EXTENDED_GAME_TIME"
     },
     {
       "date": "12.12.2026 18.00",
