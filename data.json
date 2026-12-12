@@ -571,7 +571,7 @@
       "date": "12.12.2026 18.00",
       "homeTeam": "Kärpät",
       "awayTeam": "HIFK",
-      "result": "",
+      "result": "1",
       "predictions": {
         "Asko": "1",
         "Markus": "1",
@@ -580,7 +580,10 @@
         "Kari": "1",
         "Pasi": "1",
         "Olavi": "1"
-      }
+      },
+      "homeGoals": 4,
+      "awayGoals": 2,
+      "finishedType": "ENDED_DURING_REGULAR_GAME_TIME"
     },
     {
       "date": "15.12.2026 18.30",
