@@ -604,7 +604,7 @@
       "date": "17.12.2026 18.30",
       "homeTeam": "Kärpät",
       "awayTeam": "K-Espoo",
-      "result": "",
+      "result": "2",
       "predictions": {
         "Asko": "1",
         "Markus": "1",
@@ -613,7 +613,10 @@
         "Kari": "1",
         "Pasi": "1",
         "Olavi": "1"
-      }
+      },
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "finishedType": "ENDED_DURING_EXTENDED_GAME_TIME"
     },
     {
       "date": "19.12.2026 17.00",
