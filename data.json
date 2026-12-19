@@ -622,7 +622,7 @@
       "date": "19.12.2026 17.00",
       "homeTeam": "Sport",
       "awayTeam": "Kärpät",
-      "result": "",
+      "result": "1",
       "predictions": {
         "Asko": "1",
         "Markus": "1",
@@ -631,7 +631,10 @@
         "Kari": "1",
         "Pasi": "1",
         "Olavi": "1"
-      }
+      },
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finishedType": "ENDED_DURING_WINNING_SHOT_COMPETITION"
     },
     {
       "date": "26.12.2026 17.00",
