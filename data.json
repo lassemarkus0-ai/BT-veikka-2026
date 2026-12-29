@@ -661,7 +661,7 @@
       "date": "28.12.2026 18.30",
       "homeTeam": "KooKoo",
       "awayTeam": "Kärpät",
-      "result": "",
+      "result": "1",
       "predictions": {
         "Asko": "1",
         "Markus": "1",
@@ -670,7 +670,10 @@
         "Kari": "2",
         "Pasi": "2",
         "Olavi": "1"
-      }
+      },
+      "homeGoals": 1,
+      "awayGoals": 2,
+      "finishedType": "ENDED_DURING_WINNING_SHOT_COMPETITION"
     },
     {
       "date": "30.12.2026 18.30",
