@@ -679,7 +679,7 @@
       "date": "30.12.2026 18.30",
       "homeTeam": "Kärpät",
       "awayTeam": "Tappara",
-      "result": "",
+      "result": "2",
       "predictions": {
         "Asko": "1",
         "Markus": "2",
@@ -688,7 +688,10 @@
         "Kari": "2",
         "Pasi": "2",
         "Olavi": "2"
-      }
+      },
+      "homeGoals": 4,
+      "awayGoals": 5,
+      "finishedType": "ENDED_DURING_EXTENDED_GAME_TIME"
     },
     {
       "date": "02.01.2027 17.00",
